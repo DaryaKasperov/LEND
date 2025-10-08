@@ -1,0 +1,16 @@
+﻿@charset "UTF-8";
+
+@import 'reset';
+@import 'variables';
+@import 'fonts';
+@import 'mixins';
+@import '_core';
+
+@import 'blocks/intro.scss';
+@import 'blocks/concert';
+@import 'blocks/going.scss';
+@import 'blocks/about.scss';
+@import 'blocks/footer.scss';
+@import 'blocks/review.scss';
+@import 'blocks/going2.scss';
+@import 'blocks/names.scss';

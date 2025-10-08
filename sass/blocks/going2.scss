@@ -1,0 +1,262 @@
+
+
+.going2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 200px;
+    border-radius: 5px;
+
+    &__box-text {
+        padding: 50px;
+        justify-content: center;
+        align-items: center;
+        
+    }
+}
+
+.goings{
+    display: none;
+}
+.goingb {
+    display: block;
+}
+.going2__box{
+    display: flex;
+    
+}
+
+    .going2__one {
+    
+               background-color: rgba(54, 54, 54, 0.31);
+        border-radius: 8px;
+        
+
+        &-text {
+            padding: 60px;
+            justify-content: center;
+            align-items: center;
+        }
+
+  
+
+h2 {
+    font-family: 'Suntage';
+        font-weight: 400;
+        font-size: 40px;
+        text-transform: uppercase;
+        color: $yellow;
+        text-align: center;
+        margin-bottom: 41px;
+}
+.tt {
+    margin-left: 8px;
+}
+p {
+    margin-bottom: 14px;
+}
+    .input-box {
+        height: 50px;
+        margin-bottom: 20px;
+      }
+
+    .input-box input,
+ textarea {
+  height: 100%;
+  width: 90%;
+  border: none;
+  border-radius: 5px;
+  background: rgba(54, 54, 54, 0.31);
+  padding: 0 20px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+.input-box textarea {
+    resize: none;
+    padding: 36px;
+}
+
+button {
+    @include btn ($pink,  $pink, 4px, #fff, 16px, 10px, 180px);
+   margin-top: 20px; 
+   margin-left: 6px;
+   cursor: pointer;
+   transition: background-color 0.3s;
+}
+.button:hover {
+    @include btn($pink, $gray, 4px, $pink, 18px, 10px, 174px);
+  }
+    }
+
+.up{
+    display: flex;
+    margin-top: 40px;
+    justify-content: center;
+    height: 72px;
+}
+select{
+    appearance: none;
+    padding: 12px 1rem ;
+    width: 28rem;
+    font-weight: 600;
+    border-radius: 5px;
+    background:#2E2E2E;
+    color:#fff;
+    transition: 0.5s;
+    background-image: url(..//../assets/icon/str.svg);
+    background-repeat: no-repeat;
+    background-position: 25.5rem;
+
+            }
+
+select:hover{
+    border: .1rem solid #fff;
+    cursor: pointer;
+   
+}
+
+select option{
+    padding: 20px 10px ;
+    width: 28rem;
+}
+
+.selected {
+    display: none;
+}
+
+    
+    @media screen and (max-width: 946px){
+
+        .going2__box{
+display: none;
+        }
+        .goings {
+            display: block;
+        }
+        .going2__one1 {
+            display: flex;
+           
+            align-items: center;
+            justify-content: center;
+    padding: 70px;
+    border-radius: 5px;
+        }
+
+       
+
+        .input-box1 {
+            transform: translate(-1%, 0%);
+            justify-content: center;
+            
+             }
+                    .going2__one1 .input-box1{
+                       
+                        width: 450px;
+                    }
+
+                    .going2__one1{   
+                        background-color: rgba(54, 54, 54, 0.31);
+                        border-radius: 8px;
+                 
+         
+                 &-text {
+                     padding: 67px 55px;
+                     justify-content: center;
+                     align-items: center;
+                 }
+
+                 h2 {
+                    font-family: 'Suntage';
+                        font-weight: 400;
+                        font-size: 30px;
+                        text-transform: uppercase;
+                        color: $yellow;
+                        text-align: center;
+                        
+                }
+
+                .input-box1 input,
+.input-box1 textarea {
+  height: 40px;
+  width: 90%;
+  border: none;
+  border-radius: 5px;
+  background: rgba(54, 54, 54, 0.31);
+  padding: 0 20px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.tt {
+    margin-left: 8px;
+}
+
+.input-box1 textarea {
+    resize: none;
+    padding: 30px;
+}
+}
+        .or {
+            display: flex;
+                    margin-left: 16px;
+                    width: 450px;
+                    justify-content: space-between;
+                    align-items: center;
+                    margin-top: 50px;
+
+
+                    
+            button {
+                @include btn ($pink,  $pink, 4px, #fff, 14px, 10px, 60px);
+                transition: background-color 0.3s;
+            }
+            .button:hover {
+                @include btn($pink, $gray, 4px, $pink, 18px, 8px, 56px);
+              }
+        }
+
+        
+    }
+    
+
+    @media screen and (max-width: 486px){
+       
+       .going2__box-text1{
+        width: 380px;
+       }
+        
+        .going2__one1 .input-box1 {
+            width: 340px;
+        }
+          .form {
+            max-width: 180px;
+            justify-content: center;
+          }
+
+          .or {
+            margin-left: 16px;
+            display: flex;
+            width: 340px;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 40px;
+
+            button {
+                @include btn ($pink,  $pink, 2px, #fff, 16px, 8px, 32px);
+
+            }
+        }
+
+        select{
+            appearance: none;
+            padding: 12px 1rem ;
+            width: 21.5rem;
+            font-weight: 600;
+            border-radius: 5px;
+            background:#2E2E2E;
+            color:#fff;
+            transition: 0.5s;
+            background-image: url(..//../assets/icon/str.svg);
+            background-repeat: no-repeat;
+            background-position: 19.5rem;
+        
+                    }
+    }

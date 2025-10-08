@@ -1,0 +1,84 @@
+.going {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+        margin-top: 200px;
+        background-color: rgba(54, 54, 54, 0.31);
+        border-radius: 8px;
+       
+       height: 364px;
+   
+   
+
+    &__box-text {
+      text-align: center;
+       
+    }
+
+h2 {
+    font-family: 'Suntage';
+        font-weight: 400;
+        font-size: 48px;
+        text-transform: uppercase;
+        color: $yellow;
+}
+p {
+    margin-bottom: 24px;
+}
+    .input-box {
+        height: 50px;
+        width: 100%;
+        margin-bottom: 24px;
+      }
+
+    .input-box input,
+ textarea {
+   
+  height: 100%;
+  width: 90%;
+  border: none;
+  border-radius: 5px;
+  background: rgba(54, 54, 54, 0.31);
+  padding:  0 20px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+.input-box textarea {
+    resize: none;
+    
+}
+
+button {
+    @include btn ($pink,  $pink, 4px, #fff, 18px, 8px, 56px);
+    transition: background-color 0.3s;
+  }
+  .button:hover {
+      @include btn($pink, $gray, 4px, $pink, 18px, 8px, 56px);
+    }
+  }
+
+  
+
+  @media screen and (max-width: 846px){
+    .input-box{
+    transform: translate(-6%, 1%);
+    
+  }
+  .form {
+    max-width: 400px;
+    justify-content: center;
+  }
+  .going .input-box {
+    height: 50px;
+    margin-bottom: 44px;
+}
+}
+
+@media screen and (max-width: 486px){
+ 
+.going .input-box {
+  width: 90%;
+}
+  .input-box {
+    transform: none; 
+}
+}

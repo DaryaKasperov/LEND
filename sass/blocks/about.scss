@@ -1,0 +1,76 @@
+.about {
+    display: flex;
+    margin-top: 200px;
+
+    
+
+h2 {
+    font-family: 'Suntage';
+        font-weight: 400;
+        font-size: 96px;
+        text-transform: uppercase;
+        color: $yellow;
+        
+}
+
+p{
+    max-width: 622px;
+    margin-bottom: 30px;
+}
+
+button{
+    @include btn ($yellow,  rgba(255, 255, 255, 0.03), 4px, $yellow, 18px, 8px, 56px);
+    backdrop-filter: blur(20px);
+    transition: background-color 0.3s;
+}
+.button:hover {
+    @include btn($gray, $yellow, 4px, $gray, 18px, 8px, 56px);
+  }
+
+  
+
+.img {
+    justify-content: right;
+    margin: 0;
+}
+}
+
+@media screen and (max-width: 1206px){
+    .about{
+.text{
+    max-width: 500px;
+    margin-right: 50px;
+}
+
+h2 {
+    font-size: 76px;
+}
+
+}
+}
+
+@media screen and (max-width: 1040px){
+    .about{
+      h2{
+        font-size: 54px;
+      }
+    }
+      }
+
+@media screen and (max-width: 846px){
+
+    .about{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+
+        .wrap {
+            margin: 0;
+        }
+
+        img {
+            transform: translate(5%, 5%);
+            width: 90%;
+        }
+    }
+}
